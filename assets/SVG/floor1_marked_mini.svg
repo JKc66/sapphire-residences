@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 84.34 129.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #114fcc;
+        opacity: .5;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <image width="4728" height="7237" transform="scale(.02)" xlink:href="../../flooPlans/PNG/Asset 1@4x.png"/>
+      <rect class="cls-1" y="58.26" width="29.24" height="70.84"/>
+      <rect class="cls-1" x="29.24" y="91.07" width="26.18" height="38.04"/>
+      <rect class="cls-1" x="55.42" y="58.26" width="28.92" height="70.84"/>
+      <rect class="cls-1" x=".82" y="0" width="41.36" height="59.99"/>
+    </g>
+  </g>
+</svg>

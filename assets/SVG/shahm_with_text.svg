@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67.21 81.49">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: HelveticaNeue-Medium, 'Helvetica Neue';
+        font-size: 7.96px;
+        font-weight: 500;
+        letter-spacing: -.02em;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: #f3f3f3;
+      }
+
+      .cls-3 {
+        font-family: TSSafaa-Regular, 'TS Safaa';
+        font-size: 6.37px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <g>
+        <text class="cls-1" transform="translate(0 79.2)"><tspan x="0" y="0">Shahm Real Estate</tspan></text>
+        <text class="cls-3" transform="translate(.44 69.08)"><tspan x="0" y="0">شهـــم العـقـــاريـــة</tspan></text>
+      </g>
+      <g>
+        <polygon class="cls-2" points="27.28 19.79 30.78 19.79 33.22 19.79 51.8 19.79 51.8 9.29 48.3 10.89 48.3 16.29 44.79 16.29 44.79 9.29 41.29 10.89 41.29 16.29 37.79 16.29 37.79 9.29 34.29 10.89 34.29 16.29 33.22 16.29 30.78 16.29 27.28 16.29 24.85 16.29 19.24 16.29 19.24 19.79 24.85 19.79 27.28 19.79"/>
+        <path class="cls-2" d="M51.85,31.89v-.54c0-3.75-2.72-6.47-6.47-6.47v3.5c1.51,0,2.97,1.51,2.97,3.5h-3.51v-10.51l-3.5,1.61v8.9h-3.51c0-2,1.46-3.5,2.97-3.5v-3.5c-3.75,0-6.47,2.72-6.47,6.47v.54h-15.09v3.5h15.09v2.04c0,2.87,2.09,4.96,4.96,4.96h.59c2.87,0,4.96-2.09,4.96-4.96v-2.04h8.08v-3.5h-1.08ZM41.34,37.39c0,.83-.68,1.51-1.51,1.51h-.49c-.83,0-1.51-.68-1.51-1.51v-2h3.51v2Z"/>
+        <path class="cls-2" d="M45.86,45.91h-16.1v-7.01h-4.04c-3.75,0-6.47,2.72-6.47,6.47v3.7c0,3.01-1.94,7.35-4.96,7.35,4.81,0,8.32-2.19,8.46-7.01h30.18v-3.5h-7.07ZM26.25,45.91h-3.5c0-2.04,1.51-3.5,3.5-3.5v3.5Z"/>
+        <rect class="cls-2" x="44.42" y="3.7" width="3.31" height="3.31" transform="translate(9.71 34.15) rotate(-45)"/>
+        <rect class="cls-2" x="38.4" y="3.7" width="3.31" height="3.31" transform="translate(7.95 29.89) rotate(-45)"/>
+        <rect class="cls-2" x="41.41" y=".69" width="3.31" height="3.31" transform="translate(10.96 31.14) rotate(-45)"/>
+        <rect class="cls-2" x="22.11" y="6.82" width="8.85" height="1.75"/>
+        <path class="cls-2" d="M23.9,26.63c0,1.44,1.2,2.64,2.64,2.64s2.64-1.2,2.64-2.64-1.2-2.64-2.64-2.64-2.64,1.2-2.64,2.64ZM27.44,26.63c0,.48-.42.84-.9.84s-.84-.36-.84-.84.36-.9.84-.9.9.42.9.9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
