@@ -1,0 +1,14 @@
+[data-cinematic-slide] {
+  height: 100svh;
+  min-height: 100svh;
+  scroll-margin-block-start: 0;
+}
+
+html.is-slide-transitioning {
+  overscroll-behavior-block: none;
+}
+
+html.is-slide-transitioning [data-cinematic-slide],
+html.is-slide-transitioning [data-cinematic-exit] {
+  pointer-events: none;
+}

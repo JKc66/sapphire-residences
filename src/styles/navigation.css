@@ -1,0 +1,229 @@
+/* Header */
+.site-header {
+  position: fixed;
+  z-index: 80;
+  top: 0;
+  inset-inline: 0;
+  padding-block-start: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.site-header.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.site-header.is-scene-hidden {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none;
+  transform: translateY(-20px);
+}
+
+.site-header {
+  transition:
+    opacity 0.35s,
+    visibility 0s 0.35s,
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.site-header.is-visible:not(.is-scene-hidden) {
+  transition:
+    opacity 0.35s,
+    visibility 0s,
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav {
+  position: relative;
+  z-index: 4;
+  height: var(--header);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: clamp(12px, 2vw, 28px);
+  background:
+    linear-gradient(120deg, rgba(14, 40, 67, 0.82), rgba(3, 12, 23, 0.9)), rgba(4, 12, 23, 0.88);
+  border: 1px solid rgba(157, 201, 255, 0.22);
+  box-shadow:
+    0 24px 70px rgba(0, 5, 12, 0.34),
+    inset 0 1px rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(22px) saturate(1.12);
+  -webkit-backdrop-filter: blur(22px) saturate(1.12);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+  pointer-events: auto;
+  transition:
+    background 0.25s,
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.site-header:not(.is-scrolled) .nav {
+  background: rgba(3, 10, 20, 0.46);
+  border-color: rgba(157, 201, 255, 0.15);
+  box-shadow: none;
+}
+
+.nav__brand-side {
+  min-width: 180px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav__shahm {
+  width: 46px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+}
+
+.nav__shahm img {
+  width: 38px;
+  height: 48px;
+  object-fit: contain;
+  mix-blend-mode: screen;
+}
+
+.nav__sapphire {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 92px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+}
+
+.nav__sapphire img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  mix-blend-mode: screen;
+}
+
+.nav__cta {
+  min-width: 166px;
+}
+
+.menu-toggle {
+  width: 48px;
+  height: 48px;
+  padding: 13px 11px;
+  border: 1px solid var(--line);
+  background: transparent;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.menu-toggle:hover,
+.menu-toggle:focus-visible {
+  border-color: var(--strong-line);
+  background: rgba(157, 201, 255, 0.08);
+}
+
+.menu-toggle span {
+  display: block;
+  width: 23px;
+  height: 1px;
+  margin: 6px auto;
+  background: var(--text);
+  transition: transform 0.25s;
+}
+
+.site-header.is-open .menu-toggle span:first-child {
+  transform: translateY(3.5px) rotate(45deg);
+}
+
+.site-header.is-open .menu-toggle span:last-child {
+  transform: translateY(-3.5px) rotate(-45deg);
+}
+
+.site-menu {
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  overflow: hidden;
+  padding-top: calc(var(--header) + var(--header-top) + 40px);
+  background:
+    radial-gradient(circle at 20% 80%, rgba(36, 103, 180, 0.18), transparent 34%),
+    rgba(3, 10, 20, 0.985);
+  clip-path: inset(0 0 100% 0);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    clip-path 0.62s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s 0.62s;
+}
+
+.site-header.is-open .site-menu {
+  clip-path: inset(0);
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    clip-path 0.62s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s;
+}
+
+.site-menu nav {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-content: center;
+  padding: clamp(38px, 6vw, 92px);
+  padding-right: max(clamp(38px, 6vw, 92px), calc((100vw - var(--shell)) / 2));
+}
+
+.site-menu nav a {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(2.2rem, 4.5vw, 4.8rem);
+  font-weight: 300;
+  line-height: 1.2;
+  transition:
+    color 0.2s,
+    padding 0.25s;
+}
+
+.site-menu nav a:hover,
+.site-menu nav a.is-active {
+  padding-right: 12px;
+  color: var(--blue-soft);
+}
+
+.site-menu nav span {
+  color: var(--blue-soft);
+  font-size: 0.7rem;
+}
+
+.site-menu figure {
+  position: relative;
+  overflow: hidden;
+}
+
+.site-menu figure::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: linear-gradient(90deg, transparent, var(--ink));
+}
+
+.site-menu figure img {
+  height: 100%;
+  object-fit: cover;
+}
